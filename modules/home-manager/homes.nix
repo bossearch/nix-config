@@ -46,15 +46,11 @@ in {
           ];
         };
         # optional modules
-        firefox = mkOption {
+        browser = mkOption {
           default = {};
           type = types.submodule {
             options = {
-              enable = mkOption {
-                default = false;
-                type = types.bool;
-              };
-              verticaltab = mkOption {
+              chromium = mkOption {
                 default = {};
                 type = types.submodule {
                   options = {
@@ -62,12 +58,34 @@ in {
                       default = false;
                       type = types.bool;
                     };
-                    position = mkOption {
-                      default = "left";
-                      type = types.enum [
-                        "left"
-                        "right"
-                      ];
+                  };
+                };
+              };
+              firefox = mkOption {
+                default = {};
+                type = types.submodule {
+                  options = {
+                    enable = mkOption {
+                      default = false;
+                      type = types.bool;
+                    };
+                    verticaltab = mkOption {
+                      default = {};
+                      type = types.submodule {
+                        options = {
+                          enable = mkOption {
+                            default = false;
+                            type = types.bool;
+                          };
+                          position = mkOption {
+                            default = "left";
+                            type = types.enum [
+                              "left"
+                              "right"
+                            ];
+                          };
+                        };
+                      };
                     };
                   };
                 };

@@ -7,7 +7,7 @@
   ...
 }: {
   programs.firefox = {
-    enable = homes.firefox.enable;
+    enable = homes.browser.firefox.enable;
     configPath = ".mozilla/firefox";
     policies = import ./policies {inherit hosts;};
     profiles = {

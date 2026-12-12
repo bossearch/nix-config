@@ -21,11 +21,16 @@
         vrr = false;
       }
     ];
-    firefox = {
-      enable = true;
-      verticaltab = {
-        enable = false;
-        position = "left";
+    browser = {
+      chromium = {
+        enable = true;
+      };
+      firefox = {
+        enable = true;
+        verticaltab = {
+          enable = false;
+          position = "left";
+        };
       };
     };
     game = {

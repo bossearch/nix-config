@@ -4,7 +4,7 @@
   ...
 }: let
   conditional =
-    if homes.firefox.verticaltab.enable
+    if homes.browser.firefox.verticaltab.enable
     then ''
       --toolbar-field-background-color: var(--background) !important;
       --toolbar-field-background-color-focus: var(--background) !important;

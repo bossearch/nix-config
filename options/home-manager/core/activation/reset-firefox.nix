@@ -7,8 +7,8 @@
   ...
 }:
 pkgs.writeShellScript "reset-firefox" ''
-  VERTICALTAB_ENABLE="${lib.boolToString homes.firefox.verticaltab.enable}"
-  VERTICALTAB_POSITION="${homes.firefox.verticaltab.position}"
+  VERTICALTAB_ENABLE="${lib.boolToString homes.browser.firefox.verticaltab.enable}"
+  VERTICALTAB_POSITION="${homes.browser.firefox.verticaltab.position}"
   VERTICALTAB_FILE="${config.home.homeDirectory}/.cache/${hosts.username}/verticaltab"
   PREFS="${config.programs.firefox.configPath}/${hosts.username}/prefs.js"
 

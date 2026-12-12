@@ -1,9 +1,9 @@
 {homes, ...}: let
   css =
-    if homes.firefox.verticaltab.enable
+    if homes.browser.firefox.verticaltab.enable
     then {
       browser =
-        if homes.firefox.verticaltab.position == "left"
+        if homes.browser.firefox.verticaltab.position == "left"
         then {
           left = "0px";
           right = "8px";

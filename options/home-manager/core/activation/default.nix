@@ -40,7 +40,7 @@ in {
     drunScan = lib.hm.dag.entryAfter ["writeBoundary"] ''
       ${drunScan}
     '';
-    resetFirefox = lib.mkIf homes.firefox.enable (
+    resetFirefox = lib.mkIf homes.browser.firefox.enable (
       lib.hm.dag.entryAfter ["writeBoundary"] ''
         ${resetFirefox}
       ''
