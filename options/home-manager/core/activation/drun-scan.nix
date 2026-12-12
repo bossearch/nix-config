@@ -105,6 +105,7 @@ in
       "LocalSend:localsend"
       "Waydroid:waydroid"
       "blueman-manager:blueman"
+      "chromium-browser:chromium"
       "com.libretro.RetroArch:retroarch"
       "com.mitchellh.ghostty:ghostty"
       "com.obsproject.Studio:obs"
@@ -126,6 +127,7 @@ in
 
     custom_exec=(
       "bottles:~/.nix-profile/bin/bottles"
+      "chromium:chromium"
       "discord:vesktop --use-gl=desktop"
       "firefox:firefox"
       "lutris:lutris -f"
