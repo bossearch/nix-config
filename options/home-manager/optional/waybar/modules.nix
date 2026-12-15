@@ -4,6 +4,7 @@
   lib,
   ...
 }: let
+  # TODO: move this to waybar/style.nix
   base07 = "#${config.colorScheme.palette.base07}";
   base08 = "#${config.colorScheme.palette.base08}";
   base0A = "#${config.colorScheme.palette.base0A}";
@@ -22,7 +23,7 @@ in {
     mainBar = {
       "custom/launcher" = {
         "exec" = "~/.config/waybar/scripts/launcher/uptime.sh";
-        "format" = "  ";
+        "format" = " {} ";
         "interval" = 60;
         "on-click" = "~/.config/waybar/scripts/launcher/launcher-left.sh";
         "on-click-right" = "~/.config/waybar/scripts/launcher/launcher-right.sh";
@@ -70,7 +71,8 @@ in {
         # "separate-outputs"= true;
         "icon" = false;
         "tooltip" = false;
-        "on-click" = "~/.config/hypr/scripts/quit.sh";
+        "on-click" = "hyprctl dispatch 'hl.dsp.window.move({ workspace = \"r-1\", follow = true })'";
+        "on-click-right" = "hyprctl dispatch 'hl.dsp.window.move({ workspace = \"r+1\", follow = true })'";
         "on-scroll-down" = "~/.config/hypr/scripts/cycle.sh prev";
         "on-scroll-up" = "~/.config/hypr/scripts/cycle.sh next";
       };
