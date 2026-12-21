@@ -30,6 +30,10 @@
             gaps_in = 0,
             gaps_out = 0,
         })
+        hl.workspace_rule({
+            workspace = "10",
+            layout = "lua:custom_grid",
+        })
       '';
     };
   };
